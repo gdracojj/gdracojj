@@ -1,142 +1,32 @@
-# Gabriel Draco
+# Gabriel Silva
 
-### Data Engineer | Python | SQL | PostgreSQL | Data & AI
+Sou estudante de **Ciência de Dados e Inteligência Artificial na Universidade Veiga de Almeida (UVA)**, com previsão de formação entre 2026 e 2028. Nos meus projetos, aplico programação para consultar dados públicos e estruturar informações operacionais, conectando APIs, regras de negócio e interfaces. Estou desenvolvendo minha trajetória em Engenharia de Dados, automação e soluções orientadas a dados.
 
-Estudante de **Ciência de Dados e Inteligência Artificial** e profissional de tecnologia em formação, direcionando minha carreira para **Engenharia de Dados**.
+## Projetos
 
-Desenvolvo projetos práticos envolvendo **ingestão, transformação, processamento e estruturação de dados**, integração de APIs e construção de pipelines para transformar dados brutos em informações preparadas para análise e consumo.
+### [Nexus](https://github.com/gdracojj/nexus)
 
-Tenho interesse em **Data Engineering, Data Analytics, Machine Learning e Inteligência Artificial**, buscando aplicar tecnologia na resolução de problemas reais de negócio.
+Projeto em desenvolvimento para facilitar a consulta e triagem de oportunidades de licitação publicadas no PNCP. A API em Python e FastAPI consulta o portal em tempo de execução, percorre páginas, normaliza registros, filtra por UF e termo do objeto e repete chamadas limitadas diante de respostas HTTP 429. Persistência de dados e gestão de Atas de Registro de Preços são etapas planejadas.
 
----
+**Tecnologias confirmadas:** Python, FastAPI, Requests, HTML, CSS e JavaScript.
 
-## 🚀 Sobre mim
+### [ControlOps](https://github.com/gdracojj/ControlOps)
 
-* 🎓 Ciência de Dados e Inteligência Artificial — UVA (2026–2028)
-* 🐍 Desenvolvimento em Python
-* 🗄️ SQL e PostgreSQL
-* 🔄 ETL / ELT e pipelines de dados
-* 🔌 APIs REST e integração de fontes
-* 📊 Data Analytics, Power BI e visualização de dados
-* 🤖 Inteligência Artificial, LLMs e IA Generativa
-* 🐧 Linux / Fedora
-* 🧠 Aprendizado baseado no desenvolvimento de projetos reais
+Aplicação para interpretar e padronizar mensagens de assunção de serviço, comparar os dados reconhecidos com uma escala e classificar ocorrências para consulta em API e dashboard. O projeto inclui armazenamento local em JSON e testes automatizados do parser.
 
----
+**Tecnologias confirmadas:** Python, FastAPI, Pydantic, JSON, HTML, CSS, JavaScript e pytest. O repositório também contém um cliente opcional em Node.js para integração com WhatsApp.
 
-## 🛠️ Tecnologias
+## IA no processo de desenvolvimento
 
-### Programação
+No desenvolvimento do Nexus e em outras tarefas técnicas, coordeno Hermes, Claude e Codex como ferramentas e agentes de apoio: decomponho tarefas e direciono análise de código, investigação de problemas, implementação e revisão conforme necessário. Acompanho as mudanças com Git, branches e revisão de diffs, uso os testes existentes quando aplicável e valido os resultados antes de aceitar alterações. Essa orquestração descreve meu processo de desenvolvimento; não é uma funcionalidade atribuída ao Nexus.
 
-* Python
-* SQL
-* Node.js
+## Tecnologias e áreas de desenvolvimento
 
-### Engenharia de Dados
+Os projetos demonstram uso de **Python, FastAPI, APIs HTTP/REST, processamento e normalização de dados, JSON, testes automatizados, Git e GitHub**. Meu foco de aprendizado e evolução está em Engenharia de Dados, automação, soluções orientadas a dados, Business Intelligence e aplicações de Inteligência Artificial.
 
-* ETL / ELT
-* Data Pipelines
-* Data Processing
-* Data Transformation
-* Data Modeling
+No Nexus, **PostgreSQL e persistência** estão planejados para uma etapa futura; não fazem parte da implementação atual.
 
-### Bancos de Dados
+## Contato
 
-* PostgreSQL
-* MongoDB
-* NoSQL
-
-### APIs & Integração
-
-* REST APIs
-* FastAPI
-
-### Analytics & BI
-
-* Power BI
-* Tableau
-* Pandas
-
-### Big Data
-
-* Apache Spark
-* Hadoop
-* Neo4j
-
-### Ferramentas & Ambiente
-
-* Git
-* GitHub
-* Linux
-* VS Code
-
-### Em desenvolvimento
-
-* Docker
-* Cloud / AWS
-* Machine Learning
-* LLMs
-* IA Generativa
-
----
-
-## 📌 Projetos
-
-### VTAL CCOR V2
-
-Pipeline de dados desenvolvido para transformar **mensagens não estruturadas provenientes do WhatsApp em dados estruturados e preparados para análise**.
-
-O projeto contempla:
-
-* 📥 Ingestão de dados brutos provenientes do WhatsApp Web
-* ⚙️ Processamento e transformação dos dados
-* 🧹 Padronização e validação
-* 🔗 Enriquecimento através do relacionamento com tabelas dimensionais
-* 📐 Aplicação de regras de negócio
-* 📊 Disponibilização dos dados consolidados para dashboard
-* ⏱️ Redução de aproximadamente **1h30 por ciclo** no trabalho manual de conferência das assunções
-
-**Stack:** Python · FastAPI · Node.js · WhatsApp Web
-
-> Projeto desenvolvido no contexto da PD7 Technology.
-
----
-
-### NEXUS
-
-Sistema de filtragem e gestão de **licitações públicas**, desenvolvido a partir de uma necessidade real identificada na RCCS Licitações.
-
-O projeto utiliza a **API do PNCP (Portal Nacional de Contratações Públicas)** como fonte de dados e estrutura o fluxo de ingestão, processamento e armazenamento das informações.
-
-Principais objetivos:
-
-* 🔌 Consumir dados através da API do PNCP
-* 📥 Realizar ingestão e processamento dos dados
-* 🔎 Filtrar oportunidades por palavra-chave, modalidade, região/UF e prazo
-* 🗄️ Estruturar e armazenar dados em PostgreSQL
-* 📊 Preparar dados para consultas e análise
-* 📋 Estruturar uma camada de gestão pós-licitação
-* 📑 Acompanhar informações de atas, vigência, quantitativos e prazos de reajuste
-
-**Stack:** Python · PostgreSQL · DBeaver · API PNCP
-
-> Projeto em desenvolvimento para a RCCS Licitações.
-
----
-
-## 🎯 Objetivo profissional
-
-Estou construindo minha carreira em tecnologia com foco em **Engenharia de Dados**, desenvolvendo experiência prática em pipelines, processamento, integração e armazenamento de dados.
-
-Minha trajetória também contempla **Data Analytics e Inteligência Artificial**, áreas que complementam minha formação e ampliam minha capacidade de desenvolver soluções orientadas a dados.
-
-Meu objetivo é evoluir tecnicamente na construção de **arquiteturas e pipelines de dados cada vez mais robustos, escaláveis e preparados para aplicações de Analytics e AI**.
-
----
-
-## 📫 Contato
-
-📧 E-mail: gabrielmrc70@gmail.com
-💼 LinkedIn: https://www.linkedin.com/in/gabriel-silva-550525337/
-
-
+- E-mail: [gabrielmrc70@gmail.com](mailto:gabrielmrc70@gmail.com)
+- LinkedIn: [gabriel-silva-550525337](https://www.linkedin.com/in/gabriel-silva-550525337/)
