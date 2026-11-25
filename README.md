@@ -138,7 +138,7 @@ Análise exploratória e descritiva de dados de compras, estoque, fornecedores, 
 
 **Ciência de Dados e Inteligência Artificial**: Universidade Veiga de Almeida (UVA), 2026 a 2028
 
-**FIAP, Big Data & Analytics (conhecimento acadêmico):** Data Mining, Text Mining, Opinion Mining, governança de Big Data, Machine Learning, R, Tableau, Spark, MongoDB, NoSQL, Hadoop e Neo4j.
+**FIAP, Big Data & Analytics:** Data Mining, Text Mining, Opinion Mining, governança de Big Data, Machine Learning, R, Tableau, Spark, MongoDB, NoSQL, Hadoop e Neo4j.
 
 **Fundação Bradesco:** Excel e Power BI.
 
