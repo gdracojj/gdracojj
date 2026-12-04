@@ -123,7 +123,7 @@ Solução que criei e desenvolvi do início ao fim na PD7 Technology, em produç
 
 ## Experiência
 
-**Analista de Dados** · PD7 Technology · fevereiro a outubro de 2026 (promovido de Operador Predial)
+**Analista de Dados** · PD7 Technology · fevereiro a outubro de 2026
 Projetos de dados, BI e automação:
 - **VTAL CCOR V2:** pipeline de dados operacionais (acima).
 - **CCF:** dashboard financeiro que consolida a receita das verticais da empresa. Fluxo: Google Sheets → Google Sheets API (service account) → Power BI, com atualização agendada. Em produção.
