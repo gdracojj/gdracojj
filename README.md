@@ -1,159 +1,126 @@
-# Gabriel Draco
+# Gabriel Silva
 
-### Data Engineering | Data Analytics | Python | SQL | PostgreSQL
+### Analista de Dados | BI | Analytics | Engenharia de Dados
 
-Analista de Dados em transição para **Engenharia de Dados** e estudante de **Ciência de Dados e Inteligência Artificial na Universidade Veiga de Almeida (UVA)**. Construo pipelines que recebem dados de origens desorganizadas (APIs públicas, mensagens em texto livre, planilhas), tratam, validam, persistem e disponibilizam para consumo por API e dashboard.
+Profissional de Dados com experiência em análise, integração e transformação de dados, desenvolvimento de dashboards e automação de processos. Atualmente curso **Ciência de Dados e Inteligência Artificial** na Universidade Veiga de Almeida (UVA), com foco em Analytics, Business Intelligence e Engenharia de Dados.
 
-Meu foco é desenvolver pipelines confiáveis, estruturar dados de diferentes fontes e transformar informação bruta em recurso útil para análise e tomada de decisão. Combino fundamentos de Engenharia de Software, Engenharia de Dados e Analytics, com desenvolvimento prático, testes e validação técnica.
+<p align="left">
+  <a href="mailto:gabrielmrc70@gmail.com"><img src="https://img.shields.io/badge/Email-gabrielmrc70%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/gabriel-silva-550525337/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/gdracojj"><img src="https://img.shields.io/badge/GitHub-gdracojj-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-Em busca de oportunidades em Engenharia de Dados, Analytics Engineering e Backend com dados.
+## 🛠️ Tecnologias e Habilidades Técnicas
 
----
+### Linguagens e Desenvolvimento
 
-## Tecnologias e ferramentas
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+</p>
 
-**Linguagens e desenvolvimento**
-- Python, SQL, JavaScript, HTML5 e CSS3
+- **Python** — processamento, tratamento, validação e automação de dados.
+- **SQL** — consultas, filtros, ordenação, agregações e manipulação de dados relacionais.
+- **JavaScript e TypeScript** — desenvolvimento de funcionalidades e interfaces.
+- **Node.js** — desenvolvimento e integração de aplicações.
+- **FastAPI** — construção de APIs REST e serviços de integração.
 
-**Engenharia de Dados**
-- ETL / ELT, ingestão e integração de dados
-- Consumo de APIs REST com paginação, retry, timeout e backoff exponencial
-- Parsing, normalização e enriquecimento por tabelas de referência
-- Validação e qualidade de dados
-- Persistência idempotente (UPSERT), deduplicação por chave de negócio
-- Checkpoints e retomada de processamento
-- PostgreSQL, SQLAlchemy, Alembic
-- JSON / JSONB, hash SHA-256 para detecção de alterações
+### Engenharia de Dados
 
-**Backend e APIs**
-- FastAPI, REST APIs, Pydantic
-- Padrão Repository, arquitetura em camadas (API, serviço, repositório, persistência)
-- Node.js, TypeScript
+- **ETL/ELT** — construção e manutenção de pipelines de dados.
+- **Data Ingestion** — ingestão de dados provenientes de APIs, planilhas e fontes não estruturadas.
+- **Data Quality** — validação, limpeza, padronização e normalização de dados.
+- **Data Transformation** — transformação, enriquecimento e estruturação de dados.
+- **Data Modeling** — modelagem de dados relacionais e dimensional.
+- **Data Integration** — integração de diferentes fontes e sistemas.
+- **Idempotência e Deduplicação** — consistência e confiabilidade na persistência de dados.
+- **JSON e JSONB** — processamento e armazenamento de dados semiestruturados.
+- **Automação de Processos** — rotinas automatizadas de processamento e atualização de dados.
 
-**Qualidade e entrega**
-- Pytest (parser, clientes de API, CLI, rotas, integração com PostgreSQL, migrações)
-- GitHub Actions (CI com PostgreSQL, `pip check`, `pip-audit`, checagem de sintaxe JS)
-- Git e GitHub
+### Bancos de Dados e Armazenamento
 
-**Analytics e Business Intelligence**
-- Power BI, Excel
-- Análise exploratória e descritiva de dados
-- Indicadores e visualização de informações
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver">
+  <img src="https://img.shields.io/badge/NoSQL-4B8BBE?style=for-the-badge" alt="NoSQL">
+</p>
 
-**Ambiente**
-- Linux, VS Code, DBeaver, pgAdmin
+### Big Data e Processamento Distribuído
 
-**Em estudo**
-- Docker e conteinerização
-- Cloud e serviços de infraestrutura
-- Modelagem de dados (Data Warehouse, Data Lake)
-- Machine Learning e aplicações de IA
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark e PySpark">
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop">
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
+</p>
 
----
+### Cloud e Integração de Dados
 
-## Projetos em destaque
+<p>
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Platform">
+  <img src="https://img.shields.io/badge/Google%20Cloud%20Storage-4285F4?style=for-the-badge&logo=googlecloudstorage&logoColor=white" alt="Google Cloud Storage">
+  <img src="https://img.shields.io/badge/Google%20Sheets%20API-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets API">
+</p>
 
-### [NEXUS: Engenharia de Dados e Analytics para Licitações Públicas](https://github.com/gdracojj/nexus)
+- Google Cloud Service Account.
+- Integração de APIs e serviços externos.
+- Automação e atualização de indicadores a partir de fontes em nuvem.
 
-Plataforma independente que coleta, organiza e disponibiliza dados públicos do Portal Nacional de Contratações Públicas (PNCP), para que analistas de licitação consultem e acompanhem oportunidades. Nasceu de uma necessidade real de negócio.
+### Análise de Dados e Business Intelligence
 
-**Fluxo de ingestão:** CLI de coleta → serviço de sincronização → cliente PNCP → parser → repositório → PostgreSQL
-**Fluxo de consulta:** interface web → FastAPI → serviço → repositório
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+</p>
 
-**Ingestão e resiliência**
-- Integração com a API REST do PNCP com ingestão paginada, orquestração por unidade federativa e coleta nacional.
-- Timeout, até 5 tentativas, backoff exponencial, tratamento de erros HTTP, respeito ao `Retry-After` e ao limite de requisições (429).
-- Coleta via CLI separada do caminho de leitura HTTP.
-- Lock consultivo (advisory lock) do PostgreSQL para evitar coletas concorrentes.
-- Histórico de sincronização, checkpoints por página gravados na mesma transação da persistência e retomada de processos interrompidos.
-- Reaproveitamento de resultados recentes.
+- **Power BI** — construção de dashboards, indicadores e acompanhamento operacional.
+- **Excel** — organização, tratamento e análise de dados.
+- **Tableau** — visualização e análise de dados.
+- **Pandas** — manipulação, tratamento e análise de dados com Python.
+- Análise Exploratória e Descritiva · KPIs e Indicadores de Desempenho · Data Visualization.
 
-**Dados e persistência**
-- Parsing, normalização e validação de registros.
-- Modelagem relacional com PostgreSQL, SQLAlchemy e migrações com Alembic.
-- UPSERT transacional e idempotente, em lotes de até 250 chaves, com `numeroControlePNCP` como chave única.
-- Hash SHA-256 para identificar alterações e payload original preservado em JSONB para rastreabilidade.
+### Qualidade, Testes e DevOps
 
-**API e interface**
-- API REST com FastAPI: filtros por UF, termo e prazo, validação de parâmetros e paginação limitada.
-- Interface web em JavaScript, HTML e CSS puros, com visões de tabela, linha do tempo e quadro, estados de carregamento e erro, cancelamento de requisição e indicação de atualidade e completude dos dados.
+<p>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
 
-**Qualidade e segurança**
-- Testes de parser, cliente PNCP, CLI, rotas, integração com PostgreSQL em schema isolado, migrações, concorrência de coleta e caminhos de falha.
-- CI no GitHub Actions: PostgreSQL 16, Python 3.10 e 3.14, `pip check`, `pip-audit` e checagem de sintaxe JS.
-- Auditoria de segurança: variáveis de ambiente e proteção do `.env`, SQL parametrizado, validação de entrada, tratamento de erros, headers HTTP de segurança e CSP.
+- **Pytest** — testes unitários e de integração.
+- **Git e GitHub** — versionamento e gerenciamento de projetos.
+- **GitHub Actions** — automação de testes e integração contínua (CI).
+- **Docker** — conteinerização de aplicações.
+- **Linux** — ambiente de desenvolvimento e execução de aplicações.
 
-**Desenvolvimento orientado a especificação (SDD):** escrevi e validei as especificações (arquitetura, ingestão, segurança, testes), decomponho em tarefas, implemento com apoio de Claude Code, rodo testes independentes, reviso com foco em segurança e valido no CI.
+### Inteligência Artificial e Desenvolvimento Assistido
 
-**Tecnologias:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Requests · Pytest · GitHub Actions · JavaScript · HTML · CSS
+- Claude Code · OpenAI Codex · Spec-Driven Development · Harness Engineering · Orquestração de Agentes de IA.
 
-**Status:** projeto independente, fora de produção. A validação operacional completa da coleta nacional ainda está pendente.
+### Projetos em destaque
 
-<!-- Adicionar aqui: print da interface e/ou diagrama do fluxo de ingestão
-![NEXUS](docs/nexus-interface.png)
--->
+- [**Nexus**](https://github.com/gdracojj/nexus) — aplicação para consulta e triagem de oportunidades de licitação publicadas no PNCP.
+- [**ControlOps**](https://github.com/gdracojj/ControlOps) — solução para interpretar e padronizar mensagens operacionais, comparando dados reconhecidos com escalas.
 
----
+### Idiomas
 
-### VTAL CCOR V2 / [ControlOps](https://github.com/gdracojj/ControlOps): Pipeline de Dados Operacionais
+- Português: nativo
+- Inglês: B2
 
-Solução que criei e desenvolvi do início ao fim na PD7 Technology, em produção em servidor da empresa, para automatizar a validação de informações de assunção de serviço. O fluxo transforma mensagens operacionais não estruturadas do WhatsApp em registros estruturados, compara com tabelas de referência e classifica cada ocorrência.
-
-**Fluxo:** mensagens do WhatsApp Web → ingestão → parsing e padronização → enriquecimento por tabelas dimensão (escalas, colaboradores, postos, regras de plantão) → validação e identificação de divergências → classificação por regras de negócio → persistência idempotente em PostgreSQL → dashboard operacional
-
-**Principais implementações**
-- Parsing de mensagens em texto livre, com extração e normalização de nomes, postos e horários.
-- Matching textual aproximado (RapidFuzz) e aplicação de regras de negócio.
-- Classificação das ocorrências: regular, atrasada, antecipada, divergente e ausente.
-- Persistência idempotente em PostgreSQL.
-- Integração entre serviços (Python/FastAPI e Node.js/TypeScript) e API REST para o dashboard.
-- Testes automatizados, incluindo validação do parser.
-
-**Impacto operacional:** redução de aproximadamente 1h30 por ciclo de conferência manual.
-
-**ControlOps:** é este mesmo projeto em refatoração para uma versão pública de portfólio, com dados mockados, sem referências à empresa. A refatoração está em andamento.
-
-**Tecnologias:** Python · FastAPI · Node.js · TypeScript · PostgreSQL · Pydantic · Jinja2 · RapidFuzz · Pytest
-
-<!-- Adicionar aqui: print do dashboard do ControlOps
-![ControlOps](docs/controlops-dashboard.png)
--->
-
----
-
-## Experiência
-
-**Analista de Dados** · PD7 Technology · fevereiro a outubro de 2026
-Projetos de dados, BI e automação:
-- **VTAL CCOR V2:** pipeline de dados operacionais (acima).
-- **CCF:** dashboard financeiro que consolida a receita das verticais da empresa. Fluxo: Google Sheets → Google Sheets API (service account) → Power BI, com atualização agendada. Em produção.
-- **PD7 AI First:** atuação como pesquisador de tecnologia, com entrevistas com gestores e supervisores, questionários, priorização por matriz e documentação executiva.
-
-**Analista de Dados (PJ)** · RCCS Licitações · julho/2023 a fevereiro/2026
-Análise exploratória e descritiva de dados de compras, estoque, fornecedores, pedidos e licitações, com Excel, Power BI e ERP Bling, para inteligência comercial e controle operacional. Análise histórica em Power BI.
-
----
-
-## Formação
-
-**Ciência de Dados e Inteligência Artificial**: Universidade Veiga de Almeida (UVA), 2026 a 2028
-
-**FIAP, Big Data & Analytics:** Data Mining, Text Mining, Opinion Mining, governança de Big Data, Machine Learning, R, Tableau, Spark, MongoDB, NoSQL, Hadoop e Neo4j.
-
-**Fundação Bradesco:** Excel e Power BI.
-
-**Idiomas:** Português (nativo) · Inglês (B2) · Espanhol (básico)
-
----
-
-## Como trabalho com IA
-
-Uso Claude Code e Codex para acelerar o desenvolvimento. Eu defino os requisitos, escrevo as especificações, decomponho as tarefas e reviso o código, e nada entra sem teste e CI passando.
-
----
-
-## Contato
-
-- **GitHub:** [github.com/gdracojj](https://github.com/gdracojj)
-- **LinkedIn:** [gabriel-silva-550525337](https://www.linkedin.com/in/gabriel-silva-550525337/)
-- **E-mail:** gabrielmrc70@gmail.com
+<p align="center">
+  <i>Transformando dados em informação para apoiar decisões melhores.</i>
+</p>
