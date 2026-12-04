@@ -1,6 +1,6 @@
 # Gabriel Silva
 
-### Analista de Dados | BI | Analytics | Engenharia de Dados
+### Engenheiro de Dados | Databricks | Spark | BI | Analytics | ETL/ELT | PostgreSQL 
 
 Profissional de Dados com experiência em análise, integração e transformação de dados, desenvolvimento de dashboards e automação de processos. Atualmente curso **Ciência de Dados e Inteligência Artificial** na Universidade Veiga de Almeida (UVA), com foco em Analytics, Business Intelligence e Engenharia de Dados.
 
